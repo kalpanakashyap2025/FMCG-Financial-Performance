@@ -1,1 +1,1 @@
-# FMCG-Financial-Performance
+I extracted 100,000 FMCG sales lines from SQL Server, prepared them in Power Query, and built a star schema in Power BI. I created DAX measures and two interactive report pages, tested regional RLS in Desktop, and published the report. I connected the local SQL Server through a Personal Gateway, verified an on-demand refresh, and configured a daily schedule.
